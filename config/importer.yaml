@@ -1,0 +1,17 @@
+# Settings of the customer CSV importer (importer/settings.py reads this file at start-up).
+
+# Where the nightly job picks up customer files.
+inbox_dir: /srv/reports/inbox
+
+# CSV dialect of the files the CRM exports.
+delimiter: ";"
+encoding: utf-8
+
+# Drop a row whose customer_id was already imported earlier in the same file.
+skip_duplicate_rows: true
+
+# Rows per INSERT statement.
+batch_size: 200
+
+# Who hears about a file that fails to import.
+notify: reports-team@example.com
