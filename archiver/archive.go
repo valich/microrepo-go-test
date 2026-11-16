@@ -10,7 +10,7 @@ import (
 	"time"
 )
 
-const keepOriginals = true
+const keepOriginals = false
 
 // ArchiveDay packs the report files of day found in dir into dir/archive-YYYY-MM-DD.tar and
 // returns the archive's path.

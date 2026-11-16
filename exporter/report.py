@@ -7,7 +7,7 @@ import gzip
 import io
 from collections.abc import Iterable
 
-COMPRESS_REPORTS = False
+COMPRESS_REPORTS = True
 
 HEADER = ["account", "month", "invoice", "amount_cents"]
 
