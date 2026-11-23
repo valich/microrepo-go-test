@@ -12,7 +12,11 @@ func lateFee(daysLate int) int {
 	if daysLate <= 0 {
 		return 0
 	}
-	return 500
+	fee := 100 * daysLate
+	if fee > 3000 {
+		fee = 3000
+	}
+	return fee
 }
 
 // InvoiceTotal is what the customer owes for inv, late fee included.

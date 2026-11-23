@@ -15,7 +15,7 @@ class Entry:
 
 
 def _is_billable(entry: Entry) -> bool:
-    return entry.amount_cents > 0
+    return entry.amount_cents > 0 and not entry.internal
 
 
 def report_total(entries: Iterable[Entry]) -> int:
