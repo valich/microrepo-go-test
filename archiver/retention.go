@@ -7,7 +7,7 @@ import (
 )
 
 func retentionDays() int {
-	return 30
+	return 90
 }
 
 // PurgeOld deletes the day archives of dir past the retention period and returns how many it

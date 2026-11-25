@@ -2,7 +2,7 @@ package billing
 
 import "sort"
 
-const reminderAfterDays = 7
+const reminderAfterDays = 14
 
 // DueReminders returns the invoices a payment reminder goes out for today, most overdue first.
 func DueReminders(invoices []Invoice) []Invoice {

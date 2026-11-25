@@ -1,7 +1,7 @@
 """Limits the importer enforces on incoming customer files."""
 
 # Largest CSV row, in bytes, the importer accepts.
-MAX_ROW_BYTES = 4096
+MAX_ROW_BYTES = 16384
 
 # Largest customer file, in bytes, the importer opens.
 MAX_FILE_BYTES = 50 * 1024 * 1024

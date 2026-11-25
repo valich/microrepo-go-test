@@ -7,7 +7,7 @@ from pathlib import Path
 
 
 def _retention_days() -> int:
-    return 30
+    return 90
 
 
 def purge_old_reports(export_dir: Path, today: dt.date) -> list[Path]:

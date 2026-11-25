@@ -9,7 +9,7 @@ import requests
 
 log = logging.getLogger(__name__)
 
-MAX_ATTEMPTS = 3
+MAX_ATTEMPTS = 6
 BACKOFF_SECONDS = 30
 
 
